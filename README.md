@@ -1,8 +1,8 @@
 # fridge-light-saw-everything
 
-[![License](https://img.shields.io/github/license/hungndp/fridge-light-saw-everything)](https://github.com/hungndp/fridge-light-saw-everything/blob/main/LICENSE)
-[![Last commit](https://img.shields.io/github/last-commit/hungndp/fridge-light-saw-everything)](https://github.com/hungndp/fridge-light-saw-everything/commits/main)
-[![Repo size](https://img.shields.io/github/repo-size/hungndp/fridge-light-saw-everything)](https://github.com/hungndp/fridge-light-saw-everything)
+[![make.fun competition](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d.svg)](https://make.fun)
+[![rank](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/hungndp/fridge-light-saw-everything/rank.svg)](https://make.fun)
+[![reward](https://make.fun/badge/u-crisp-walrus-32-your-fridge-light-saw-everything-at-7c38b40d/hungndp/fridge-light-saw-everything/reward.svg)](https://make.fun)
 
 A tiny program that writes one line — spoken by the fridge light at 3 a.m. — to `/output/entry.txt`.
 
